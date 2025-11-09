@@ -18,6 +18,15 @@ const Card = ({
   );
 };
 
+// WhatsApp function for course enquiries
+const openWhatsAppCourse = (courseTitle) => {
+  const message = `Hello! I'm interested in the "${courseTitle}" course. Can you provide more details?`;
+  const phoneNumber = '+919177587609';
+  const encodedMessage = encodeURIComponent(message);
+  const url = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+  window.open(url, '_blank');
+};
+
 export const CourseCard = ({ course }) => {
   return (
     <Card>
@@ -58,15 +67,25 @@ export const CourseCard = ({ course }) => {
           <span>👥 {course.category}</span>
         </div>
 
-        <Link to={`/courses/${course.id}`}>
+        <div className="flex gap-2">
+          <Link to={`/courses/${course.id}`} className="flex-1">
+            <motion.button
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
+              className="w-full py-3 bg-gray-100 text-gray-700 font-semibold rounded-lg hover:bg-gray-200 transition-all duration-300"
+            >
+              View Details
+            </motion.button>
+          </Link>
           <motion.button
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
-            className="w-full py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold rounded-lg hover:shadow-lg transition-all duration-300"
+            onClick={() => openWhatsAppCourse(course.title)}
+            className="flex-1 py-3 bg-green-600 text-white font-semibold rounded-lg hover:bg-green-700 transition-all duration-300"
           >
-            View Course
+            Enquire
           </motion.button>
-        </Link>
+        </div>
       </div>
     </Card>
   );

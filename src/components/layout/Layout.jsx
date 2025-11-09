@@ -1,6 +1,8 @@
 import { motion } from 'framer-motion';
 import Header from './Header';
 import Footer from './Footer';
+import WhatsAppFloating from '../../utils/WhatsAppFloating';
+
 
 const Layout = ({ children }) => {
   return (
@@ -16,6 +18,7 @@ const Layout = ({ children }) => {
         {children}
       </motion.main>
       <Footer />
+      <WhatsAppFloating />
     </div>
   );
 };
