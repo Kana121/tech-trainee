@@ -1,3 +1,43 @@
+# Tech Trainee 🚀
+
+A modern, responsive React.js website for a tech education platform built with the latest web technologies.
+
+![Tech Trainee](https://img.shields.io/badge/Tech-Trainee-blue)
+![React](https://img.shields.io/badge/React-18.2.0-61dafb)
+![Vite](https://img.shields.io/badge/Vite-5.0.0-646cff)
+![Tailwind](https://img.shields.io/badge/Tailwind-3.3.0-38b2ac)
+
+---
+
+## ✨ Features
+
+- ⚡ **Blazing Fast** – Powered by Vite for optimal performance  
+- 🎨 **Modern UI** – Beautiful gradients and animations with Tailwind CSS  
+- 📱 **Responsive** – Works perfectly on all devices  
+- 🎯 **Smooth Animations** – Framer Motion for delightful interactions  
+- 🚀 **SEO Ready** – Proper meta tags and semantic HTML  
+- ♿ **Accessible** – WCAG compliant with ARIA labels  
+- 🔧 **Developer Friendly** – Clean file structure and reusable components  
+
+---
+
+## 🛠 Tech Stack
+
+- **Frontend Framework:** React 18  
+- **Build Tool:** Vite 5  
+- **Styling:** Tailwind CSS 3.3  
+- **Animations:** Framer Motion 10  
+- **Routing:** React Router DOM 6  
+- **Icons:** Custom SVG Icons  
+- **Fonts:** Inter (Google Fonts)
+
+---
+
+## 📦 Project Structure
+
+
+
+
 tech-trainee/
 ├── public/
 │   ├── favicon.ico
